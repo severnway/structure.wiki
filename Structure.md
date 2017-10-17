@@ -15,7 +15,7 @@ Established foundations, tools, and conventions.
 | :--- | ------: | :---- |
 | [GitHub Flavored Markdown (GFM)](https://github.github.com/gfm/) | >=0.28-gfm | Natural language material. |
 
-## Language
+## Modeling Language
 
 | Name | Version | Notes |
 | :--- | ------: | :---- |
