@@ -9,12 +9,17 @@ Established foundations, tools, and conventions.
 | [JavaScript Standard Style](https://standardjs.com/rules.html) | >=10.0.3 | JavaScript code style. |
 | [markdownlint](https://github.com/DavidAnson/markdownlint#rules--aliases) | >=0.6.1 | Markdown code style. |
 
+## Format
+
+| Name | Version | Notes |
+| :--- | ------: | :---- |
+| [GitHub Flavored Markdown (GFM)](https://github.github.com/gfm/) | >=0.28-gfm | Natural language material. |
+
 ## Language
 
 | Name | Version | Notes |
 | :--- | ------: | :---- |
 | [UML](http://www.omg.org/spec/UML/2.5/) | 2.5 | Object model specification. |
-| [GitHub Flavored Markdown (GFM)](https://github.github.com/gfm/) | >=0.28-gfm | Natural language material. |
 
 ## Development Technology
 
