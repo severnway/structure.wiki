@@ -14,6 +14,7 @@ Established foundations, tools, and conventions.
 | Name | Version | Notes |
 | :--- | ------: | :---- |
 | [GitHub Flavored Markdown (GFM)](https://github.github.com/gfm/) | >=0.28-gfm | Natural language material. |
+| [JSON](http://www.ecma-international.org/publications/standards/Ecma-404.htm) | | Liberal text object representation. Applied to received data for maximum compatibility. |
 
 ## Modeling Language
 
