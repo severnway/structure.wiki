@@ -47,6 +47,7 @@ Established foundations, tools, and conventions.
 | :--- | ------: | :---- |
 | [Babel](https://babeljs.io/) | ^6.26.0 | Transpile modern JavaScript for compatibility. |
 | [webpack](https://webpack.js.org/concepts/) | >=3.8.1 | JavaScript module bundling. |
+| [UglifyJS](https://github.com/mishoo/UglifyJS2#command-line-usage) | >=3.1.4 | JavaScript minification. |
 
 ## Development Technology
 
