@@ -13,3 +13,4 @@ Established foundations, tools, and conventions.
 
 | Name | Version | Notes |
 | :--- | ------: | :---- |
+| [EditorConfig](http://editorconfig.org/#file-format-details) | A | Program agnostic code editor configuration. |
