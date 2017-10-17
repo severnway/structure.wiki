@@ -19,3 +19,4 @@ Established foundations, tools, and conventions.
 
 | Name | Version | Notes |
 | :--- | ------: | :---- |
+| [Git](https://git-scm.com/docs/giteveryday) | >=2.14.2 | Version control. |
