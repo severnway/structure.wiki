@@ -9,6 +9,11 @@ Established foundations, tools, and conventions.
 | [JavaScript Standard Style](https://standardjs.com/rules.html) | >=10.0.3 | JavaScript code style. |
 | [markdownlint](https://github.com/DavidAnson/markdownlint#rules--aliases) | >=0.6.1 | Markdown code style. |
 
+## Technology
+
+| Name | Version | Notes |
+| :--- | ------: | :---- |
+
 ## Format
 
 | Name | Version | Notes |
