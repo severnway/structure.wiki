@@ -39,6 +39,7 @@ Established foundations, tools, and conventions.
 
 | Name | Version | Notes |
 | :--- | ------: | :---- |
+| [Node.js](https://nodejs.org/dist/latest-v8.x/docs/api/) | 8.7.0 | Server and desktop JavaScript execution. |
 
 ## Development Technology
 
