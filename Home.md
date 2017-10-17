@@ -1,1 +1,1 @@
-Severn project structure.
+Common structure for Severn works, establishing things like code conventions and build tools.
