@@ -33,6 +33,7 @@ Established foundations, tools, and conventions.
 
 | Name | Version | Notes |
 | :--- | ------: | :---- |
+| [JSDoc](http://usejsdoc.org/) | >=3.5.5 | JavaScript documentation comments. |
 
 ## Development Technology
 
