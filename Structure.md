@@ -21,3 +21,8 @@ Established foundations, tools, and conventions.
 | :--- | ------: | :---- |
 | [Git](https://git-scm.com/docs/giteveryday) | >=2.14.2 | Version control. |
 | [AVA](https://github.com/avajs/ava#documentation) | >=0.22.0 | JavaScript unit testing. |
+
+## Development Service
+
+| Name | Notes |
+| :--- | :---- |
