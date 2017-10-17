@@ -13,7 +13,7 @@ Established foundations, tools, and conventions.
 
 | Name | Version | Notes |
 | :--- | ------: | :---- |
-| [Unicode](http://www.unicode.org/versions/Unicode10.0.0/) | >=10.0.0 | Character set. Used by GFM, JavaScript. |
+| [Unicode](http://www.unicode.org/versions/Unicode10.0.0/) | >=10.0.0 | Character set. Used by GFM, I-JSON, JavaScript. |
 | [Unicode](http://www.unicode.org/versions/Unicode6.2.0/) | 6.2.0 | Character set. Used by JSON. |
 
 ## Format
