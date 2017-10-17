@@ -14,6 +14,7 @@ Established foundations, tools, and conventions.
 | Name | Version | Notes |
 | :--- | ------: | :---- |
 | [UML](http://www.omg.org/spec/UML/2.5/) | 2.5 | Object model specification. |
+| [GitHub Flavored Markdown (GFM)](https://github.github.com/gfm/) | >=0.28-gfm | Natural language material. |
 
 ## Development Technology
 
