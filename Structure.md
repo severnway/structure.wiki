@@ -22,7 +22,7 @@ Established foundations, tools, and conventions.
 | :--- | ------: | :---- |
 | [GitHub Flavored Markdown (GFM)](https://github.github.com/gfm/) | >=0.28-gfm | Natural language material. |
 | [JSON](http://www.ecma-international.org/publications/standards/Ecma-404.htm) | ECMA-404, 1e | Liberal text object representation. Applied to received data for maximum compatibility. |
-| [IJSON](https://tools.ietf.org/html/rfc7493) | RFC7493 | Conservative text object representation. Generated as sent data for maximum safety. |
+| [I-JSON](https://tools.ietf.org/html/rfc7493) | RFC7493 | Conservative text object representation. Generated as sent data for maximum safety. |
 
 ## Modeling Language
 
