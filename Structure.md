@@ -8,3 +8,8 @@ Established foundations, tools, and conventions.
 | [Seven Rules](https://chris.beams.io/posts/git-commit/#seven-rules) | | Git commit message format. |
 | [JavaScript Standard Style](https://standardjs.com/rules.html) | >=10.0.3 | JavaScript code style. |
 | [markdownlint](https://github.com/DavidAnson/markdownlint#rules--aliases) | >=0.6.1 | Markdown code style. |
+
+## Development Technology
+
+| Name | Version | Notes |
+| :--- | ------: | :---- |
