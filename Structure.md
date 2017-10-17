@@ -53,3 +53,9 @@ Established foundations, tools, and conventions.
 | Name | Notes |
 | :--- | :---- |
 | [GitHub](https://github.com/severndb) | Material hosting. Issue tracking. Contribution channel. |
+
+## Library
+
+| Name | Version | Notes |
+| :--- | ------: | :---- |
+| [tcomb](https://github.com/gcanti/tcomb/blob/master/docs/API.md) | ^3.2.24 | JavaScript domain modeling.
