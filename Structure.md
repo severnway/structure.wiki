@@ -5,3 +5,4 @@ Established foundations, tools, and conventions.
 | Name | Version | Notes |
 | :--- | ------: | :---- |
 | [Semantic Versioning](http://semver.org/spec/v2.0.0.html) | 2.0.0 | Package version number format. |
+| [Seven Rules](https://chris.beams.io/posts/git-commit/#seven-rules) | | Git commit message format. |
