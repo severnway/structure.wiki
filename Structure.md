@@ -26,3 +26,4 @@ Established foundations, tools, and conventions.
 
 | Name | Notes |
 | :--- | :---- |
+| [GitHub](https://github.com/severndb) | Material hosting. Issue tracking. Contribution channel. |
