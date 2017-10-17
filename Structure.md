@@ -46,6 +46,7 @@ Established foundations, tools, and conventions.
 | Name | Version | Notes |
 | :--- | ------: | :---- |
 | [Babel](https://babeljs.io/) | ^6.26.0 | Transpile modern JavaScript for compatibility. |
+| [webpack](https://webpack.js.org/concepts/) | >=3.8.1 | JavaScript module bundling. |
 
 ## Development Technology
 
