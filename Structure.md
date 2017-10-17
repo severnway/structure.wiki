@@ -6,3 +6,4 @@ Established foundations, tools, and conventions.
 | :--- | ------: | :---- |
 | [Semantic Versioning](http://semver.org/spec/v2.0.0.html) | 2.0.0 | Package version number format. |
 | [Seven Rules](https://chris.beams.io/posts/git-commit/#seven-rules) | | Git commit message format. |
+| [JavaScript Standard Style](https://standardjs.com/rules.html) | | JavaScript code style. |
