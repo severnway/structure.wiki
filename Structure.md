@@ -71,3 +71,4 @@ Established foundations, tools, and conventions.
 | Name | Version | Notes |
 | :--- | ------: | :---- |
 | [tcomb](https://github.com/gcanti/tcomb/blob/master/docs/API.md) | ^3.2.24 | JavaScript domain modeling.
+| [Flow](https://flow.org/en/docs/) | >=0.57.3 | JavaScript static typing. |
