@@ -27,6 +27,7 @@ Established foundations, tools, and conventions.
 
 | Name | Version | Notes |
 | :--- | ------: | :---- |
+| [JavaScript](http://www.ecma-international.org/ecma-262/8.0/) | ECMA-262 8e | Leading edge JavaScript. |
 
 ## Development Technology
 
