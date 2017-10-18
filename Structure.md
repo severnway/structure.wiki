@@ -75,6 +75,11 @@ Established foundations, tools, and conventions.
 | :--- | :---- |
 | [GitHub](https://github.com/severndb) | Material hosting. Issue tracking. Contribution channel. |
 
+## Packaging
+
+| Name | Version | Notes |
+| :--- | ------: | :---- |
+
 ## Library
 
 | Name | Version | Notes |
