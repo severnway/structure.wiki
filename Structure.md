@@ -81,6 +81,11 @@ Established foundations, tools, and conventions.
 | :--- | ------: | :---- |
 | [npm](https://docs.npmjs.com/files/package.json) | | Node.js package standard. |
 
+## Publishing
+
+| Name | Notes |
+| :--- | :---- |
+
 ## Library
 
 | Name | Version | Notes |
