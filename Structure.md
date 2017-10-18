@@ -85,6 +85,7 @@ Established foundations, tools, and conventions.
 
 | Name | Notes |
 | :--- | :---- |
+| [npm](https://docs.npmjs.com/getting-started/publishing-npm-packages) | Node.js package publishing. |
 
 ## Library
 
