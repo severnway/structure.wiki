@@ -2,4 +2,5 @@ Common structure for Severn works, establishing things like code conventions and
 
 ## Contents
 
+* [Labels](Labels)
 * [Structure](Structure)
