@@ -6,5 +6,6 @@ Common labels for Severn repositories.
 | ![duplicate](label/duplicate.png) | duplicate | #e6e6e6 | Duplicate report of an issue. |
 | ![enhance](label/enhance.png) | enhance | #84b6eb | Enhancement to existing functionality. |
 | ![nonsense](label/nonsense.png) | nonsense | #e6e6e6 | Nonsensical or corrupted issue. |
+| ![optimize](label/optimize.png) | optimize | #84b6eb | Optimization of existing functionality. |
 | ![vision](label/vision.png) | vision | #d7c4fc | Description of an envisioned condition. |
 | ![writ](label/writ.png) | writ | #000000 | Related to legal systems. |
