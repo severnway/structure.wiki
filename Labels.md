@@ -11,6 +11,7 @@ Common labels for Severn repositories.
 | Label | Name | Color | Notes |
 | :---- | :--- | :---- | :---- |
 | ![feature](label/feature.png) | feature | #0e8a16 | Description of a new feature. |
+| ![module](label/module.png) | module | #0e8a16 | Description of a new module. |
 
 ## Alter
 
