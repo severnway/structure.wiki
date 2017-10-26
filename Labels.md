@@ -1,15 +1,47 @@
 Common labels for Severn repositories.
 
+## View
+
+| Label | Name | Color | Notes |
+| :---- | :--- | :---- | :---- |
+| ![vision](label/vision.png) | vision | #d7c4fc | Description of an envisioned condition. |
+
+## Add
+
+| Label | Name | Color | Notes |
+| :---- | :--- | :---- | :---- |
+| ![feature](label/feature.png) | feature | #0e8a16 | Description of a new feature. |
+
+## Alter
+
+| Label | Name | Color | Notes |
+| :---- | :--- | :---- | :---- |
+| ![enhance](label/enhance.png) | enhance | #84b6eb | Enhancement to existing functionality. |
+| ![optimize](label/optimize.png) | optimize | #84b6eb | Optimization of existing functionality. |
+
+## Fix
+
 | Label | Name | Color | Notes |
 | :---- | :--- | :---- | :---- |
 | ![bug](label/bug.png) | bug | #ee0701 | Bug report. |
+
+## Ancillary
+
+| Label | Name | Color | Notes |
+| :---- | :--- | :---- | :---- |
 | ![convention](label/convention.png) | convention | #bfdadc | Establish or alter a convention. |
 | ![document](label/document.png) | document | #bfdadc | Produce or alter documentation. |
-| ![duplicate](label/duplicate.png) | duplicate | #e6e6e6 | Duplicate report of an issue. |
-| ![enhance](label/enhance.png) | enhance | #84b6eb | Enhancement to existing functionality. |
-| ![feature](label/feature.png) | feature | #0e8a16 | Description of a new feature. |
 | ![model](label/model.png) | model | #bfdadc | Produce or alter a model. |
+
+## Errata
+
+| Label | Name | Color | Notes |
+| :---- | :--- | :---- | :---- |
+| ![duplicate](label/duplicate.png) | duplicate | #e6e6e6 | Duplicate report of an issue. |
 | ![nonsense](label/nonsense.png) | nonsense | #e6e6e6 | Nonsensical or corrupted issue. |
-| ![optimize](label/optimize.png) | optimize | #84b6eb | Optimization of existing functionality. |
-| ![vision](label/vision.png) | vision | #d7c4fc | Description of an envisioned condition. |
+
+## Absurdity
+
+| Label | Name | Color | Notes |
+| :---- | :--- | :---- | :---- |
 | ![writ](label/writ.png) | writ | #000000 | Related to legal systems. |
