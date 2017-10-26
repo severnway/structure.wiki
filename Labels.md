@@ -13,6 +13,7 @@ Common labels for Severn repositories.
 | :---- | :--- | :---- | :---- |
 | ![feature](label/feature.png) | feature | #0e8a16 | Description of a new feature. |
 | ![module](label/module.png) | module | #0e8a16 | Description of a new module. |
+| ![program](label/program.png) | program | #0e8a16 | Description of a new program. |
 
 ## Alter
 
