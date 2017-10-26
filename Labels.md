@@ -25,6 +25,7 @@ Common labels for Severn repositories.
 | Label | Name | Color | Notes |
 | :---- | :--- | :---- | :---- |
 | ![bug](label/bug.png) | bug | #ee0701 | Bug report. |
+| ![reproduced](label/reproduced.png) | reproduced | #ffffff | Bug has been reproduced. |
 
 ## Ancillary
 
