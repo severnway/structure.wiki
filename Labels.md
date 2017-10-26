@@ -3,6 +3,7 @@ Common labels for Severn repositories.
 | Label | Name | Color | Notes |
 | :---- | :--- | :---- | :---- |
 | ![bug](label/bug.png) | bug | #ee0701 | Bug report. |
+| ![convention](label/convention.png) | convention | #bfdadc | Establish or alter a convention. |
 | ![duplicate](label/duplicate.png) | duplicate | #e6e6e6 | Duplicate report of an issue. |
 | ![enhance](label/enhance.png) | enhance | #84b6eb | Enhancement to existing functionality. |
 | ![nonsense](label/nonsense.png) | nonsense | #e6e6e6 | Nonsensical or corrupted issue. |
