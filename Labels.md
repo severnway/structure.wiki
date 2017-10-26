@@ -47,6 +47,7 @@ Common labels for Severn repositories.
 
 | Label | Name | Color | Notes |
 | :---- | :--- | :---- | :---- |
+| ![declined](label/declined.png) | declined | #e6e6e6 | Issue declined. |
 | ![duplicate](label/duplicate.png) | duplicate | #e6e6e6 | Duplicate report of an issue. |
 | ![external](label/external.png) | external | #e6e6e6 | Belongs in a different repository. |
 | ![nonsense](label/nonsense.png) | nonsense | #e6e6e6 | Nonsensical or corrupted issue. |
