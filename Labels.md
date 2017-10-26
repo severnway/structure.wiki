@@ -4,6 +4,7 @@ Common labels for Severn repositories.
 
 | Label | Name | Color | Notes |
 | :---- | :--- | :---- | :---- |
+| ![horizon](label/horizon.png) | horizon | #fef2c0 | On or over the horizon. Not in easy reach. |
 | ![vision](label/vision.png) | vision | #d7c4fc | Description of an envisioned condition. |
 
 ## Add
