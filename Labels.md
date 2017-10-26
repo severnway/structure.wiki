@@ -37,6 +37,12 @@ Common labels for Severn repositories.
 | ![document](label/document.png) | document | #bfdadc | Produce or alter documentation. |
 | ![model](label/model.png) | model | #bfdadc | Produce or alter a model. |
 
+## Incentive
+
+| Label | Name | Color | Notes |
+| :---- | :--- | :---- | :---- |
+| ![bounty](label/bounty.png) | bounty | #fbca04 | Bounty available for issue. |
+
 ## Errata
 
 | Label | Name | Color | Notes |
