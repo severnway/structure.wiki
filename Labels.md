@@ -11,6 +11,7 @@ Common labels for Severn repositories.
 
 | Label | Name | Color | Notes |
 | :---- | :--- | :---- | :---- |
+| ![aspect](label/aspect.png) | aspect | #0e8a16 | Description of a new crosscutting aspect. |
 | ![feature](label/feature.png) | feature | #0e8a16 | Description of a new feature. |
 | ![module](label/module.png) | module | #0e8a16 | Description of a new module. |
 | ![program](label/program.png) | program | #0e8a16 | Description of a new program. |
