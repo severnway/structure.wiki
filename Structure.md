@@ -67,6 +67,7 @@ Established foundations, tools, and conventions.
 | Name | Version | Notes |
 | :--- | ------: | :---- |
 | [Git](https://git-scm.com/docs/giteveryday) | >=2.14.2 | Version control. |
+| [husky](https://github.com/typicode/husky/tree/dev) | beta | Shared git hooks. |
 | [AVA](https://github.com/avajs/ava#documentation) | >=0.22.0 | JavaScript test runner. |
 
 ## Development Service
