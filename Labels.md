@@ -20,6 +20,7 @@ Common labels for Severn repositories.
 
 | Label | Name | Color | Notes |
 | :---- | :--- | :---- | :---- |
+| ![case](label/case.png) | case | #c2e0c6 | A case to consider. |
 
 ## Alter
 
