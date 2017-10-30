@@ -16,6 +16,11 @@ Common labels for Severn repositories.
 | ![module](label/module.png) | module | #0e8a16 | Description of a new module. |
 | ![program](label/program.png) | program | #0e8a16 | Description of a new program. |
 
+## Detail
+
+| Label | Name | Color | Notes |
+| :---- | :--- | :---- | :---- |
+
 ## Alter
 
 | Label | Name | Color | Notes |
