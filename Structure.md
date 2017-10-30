@@ -70,6 +70,7 @@ Established foundations, tools, and conventions.
 | [husky](https://github.com/typicode/husky/tree/dev) | beta | Shared git hooks. |
 | [npm-run-all](https://github.com/mysticatea/npm-run-all/blob/master/docs/npm-run-all.md) | >=4.1.1 | npm script composition. |
 | [standard](https://github.com/standard/standard) | >=10.0.3 | JavaScript code style linter. |
+| [snazzy](https://github.com/standard/snazzy) | ^7.0.0 | Polished output for `standard`. |
 | [AVA](https://github.com/avajs/ava#documentation) | >=0.22.0 | JavaScript test runner. |
 
 ## Development Service
