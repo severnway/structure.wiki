@@ -1,5 +1,6 @@
 {
-  "MD002": false,
-  "MD013": false,
-  "MD041": false
+  "default": true,
+  "line-length": false,
+  "first-line-h1": false,
+  "first-header-h1": false
 }
