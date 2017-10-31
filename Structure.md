@@ -69,6 +69,7 @@ Established foundations, tools, and conventions.
 | [Git](https://git-scm.com/docs/giteveryday) | >=2.14.2 | Version control. |
 | [husky](https://github.com/typicode/husky/tree/dev) | beta | Shared git hooks. |
 | [npm-run-all](https://github.com/mysticatea/npm-run-all/blob/master/docs/npm-run-all.md) | >=4.1.1 | npm script composition. |
+| [sevenrules](https://github.com/severndb/sevenrules) | >=1.1.3 | Commit message linter. |
 | [standard](https://github.com/standard/standard) | >=10.0.3 | JavaScript code style linter. |
 | [snazzy](https://github.com/standard/snazzy) | ^7.0.0 | Polished output for `standard`. |
 | [jsdoc](http://usejsdoc.org/about-commandline.html) | >=3.5.5 | JavaScript API documentation generator. |
