@@ -73,6 +73,7 @@ Established foundations, tools, and conventions.
 | [snazzy](https://github.com/standard/snazzy) | ^7.0.0 | Polished output for `standard`. |
 | [jsdoc](http://usejsdoc.org/about-commandline.html) | >=3.5.5 | JavaScript API documentation generator. |
 | [Sinon.JS](http://sinonjs.org/releases/v4.0.2/) | >=4.0.2 | Test double framework. |
+| [mock-require](https://github.com/boblauer/mock-require) | >=2.0.2 | Test double module injector. |
 | [AVA](https://github.com/avajs/ava#documentation) | >=0.22.0 | JavaScript test runner. |
 
 ## Development Service
