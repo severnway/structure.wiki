@@ -102,3 +102,4 @@ Established foundations, tools, and conventions.
 | :--- | ------: | :---- |
 | [tcomb](https://github.com/gcanti/tcomb/blob/master/docs/API.md) | ^3.2.24 | JavaScript domain modeling.
 | [Flow](https://flow.org/en/docs/) | >=0.57.3 | JavaScript static typing. |
+| [symbol-enum](https://github.com/seangenabe/symbol-enum) | 4 | JavaScript enumerations. |
