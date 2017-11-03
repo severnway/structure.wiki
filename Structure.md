@@ -46,7 +46,7 @@ Established foundations, tools, and conventions.
 
 | Name | Version | Notes |
 | :--- | ------: | :---- |
-| [Node.js](https://nodejs.org/dist/latest-v8.x/docs/api/) | 8.7.0 | Server and desktop JavaScript execution. |
+| [Node.js](https://nodejs.org/dist/latest-v8.x/docs/api/) | 8 | Server and desktop JavaScript execution. |
 
 ## Build Software
 
@@ -68,14 +68,14 @@ Established foundations, tools, and conventions.
 | :--- | ------: | :---- |
 | [Git](https://git-scm.com/docs/giteveryday) | >=2.14.2 | Version control. |
 | [husky](https://github.com/typicode/husky/tree/dev) | beta | Shared git hooks. |
-| [npm-run-all](https://github.com/mysticatea/npm-run-all/blob/master/docs/npm-run-all.md) | >=4.1.1 | npm script composition. |
-| [sevenrules](https://github.com/severndb/sevenrules) | >=1.1.4 | Commit message linter. |
-| [standard](https://github.com/standard/standard) | >=10.0.3 | JavaScript code style linter. |
-| [snazzy](https://github.com/standard/snazzy) | ^7.0.0 | Polished output for `standard`. |
-| [jsdoc](http://usejsdoc.org/about-commandline.html) | >=3.5.5 | JavaScript API documentation generator. |
-| [Sinon.JS](http://sinonjs.org/releases/v4.0.2/) | >=4.0.2 | Test double framework. |
-| [mock-require](https://github.com/boblauer/mock-require) | >=2.0.2 | Test double module injector. |
-| [AVA](https://github.com/avajs/ava#documentation) | >=0.22.0 | JavaScript test runner. |
+| [npm-run-all](https://github.com/mysticatea/npm-run-all/blob/master/docs/npm-run-all.md) | 4 | npm script composition. |
+| [sevenrules](https://github.com/severndb/sevenrules) | 1 | Commit message linter. |
+| [standard](https://github.com/standard/standard) | 10 | JavaScript code style linter. |
+| [snazzy](https://github.com/standard/snazzy) | 7 | Polished output for `standard`. |
+| [jsdoc](http://usejsdoc.org/about-commandline.html) | 3 | JavaScript API documentation generator. |
+| [Sinon.JS](http://sinonjs.org/releases/v4.0.2/) | 4 | Test double framework. |
+| [mock-require](https://github.com/boblauer/mock-require) | 2 | Test double module injector. |
+| [AVA](https://github.com/avajs/ava#documentation) | 0 | JavaScript test runner. |
 
 ## Development Service
 
