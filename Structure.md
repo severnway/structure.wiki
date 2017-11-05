@@ -105,3 +105,4 @@ Established foundations, tools, and conventions.
 | [tcomb](https://github.com/gcanti/tcomb/blob/master/docs/API.md) | ^3.2.24 | Domain modeling.
 | [Flow](https://flow.org/en/docs/) | >=0.57.3 | Static typing. |
 | [symbol-enum](https://github.com/seangenabe/symbol-enum) | 4 | Enumerations. |
+| [URI.js](https://medialize.github.io/URI.js/docs.html) | 1 | URI type. |
