@@ -46,7 +46,7 @@ Established foundations, tools, and conventions.
 
 | Name | Version | Notes |
 | :--- | ------: | :---- |
-| [Node.js](https://nodejs.org/dist/latest-v8.x/docs/api/) | 8 | Server and desktop JavaScript execution. |
+| [Node.js](https://nodejs.org/dist/latest-v8.x/docs/api/) | 9 | Server and desktop JavaScript execution. |
 
 ## Build Software
 
