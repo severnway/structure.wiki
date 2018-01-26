@@ -45,6 +45,7 @@ Common labels for Severn repositories.
 | ![convention](label/convention.png) | convention | #bfdadc | Establish or alter a convention. |
 | ![document](label/document.png) | document | #bfdadc | Produce or alter documentation. |
 | ![model](label/model.png) | model | #bfdadc | Produce or alter a model. |
+| ![resource](label/resource.png) | resource | #bfdadc | Review a resource. |
 
 ## Incentive
 
