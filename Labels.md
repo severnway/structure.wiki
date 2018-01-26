@@ -20,6 +20,7 @@ Common labels for Severn repositories.
 
 | Label | Name | Color | Notes |
 | :---- | :--- | :---- | :---- |
+| ![approach](label/approach.png) | approach | #c2e0c6 | An approach to consider. |
 | ![case](label/case.png) | case | #c2e0c6 | A case to consider. |
 | ![platform](label/platform.png) | platform | #c2e0c6 | A platform variant to consider. |
 
